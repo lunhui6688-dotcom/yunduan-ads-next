@@ -2,7 +2,7 @@
  "items": [
   {
    "audience": "all",
-   "enabled": true,
+   "enabled": false,
    "image": "",
    "kind": "house",
    "link": "https://lunhui6688-dotcom.github.io/yunduan-ads-next/agent.html",
@@ -10,7 +10,7 @@
   },
   {
    "audience": "all",
-   "enabled": true,
+   "enabled": false,
    "image": "",
    "kind": "house",
    "link": "https://lunhui6688-dotcom.github.io/yunduan-ads-next/products.html",
@@ -18,7 +18,7 @@
   },
   {
    "audience": "all",
-   "enabled": true,
+   "enabled": false,
    "image": "",
    "kind": "house",
    "link": "https://lunhui6688-dotcom.github.io/yunduan-ads-next/products.html",
